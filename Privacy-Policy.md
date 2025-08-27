@@ -10,7 +10,8 @@ Drone Mission Converter ("the App") respects your privacy. This Privacy Policy e
 
 ## Mapping Missions  
 - Mapping missions are created and stored **locally on your device**.  
-- Missions may be copied manually to DJI drone controllers for flight use.  
+- Missions may be copied manually to DJI drone controllers for flight use.
+- Mission may be copied from an Enterprise controller to the phone for conversion.  
 - The App also allows conversion of enterprise-created missions for use on consumer controllers.  
 - No mapping data is uploaded or shared outside of your device unless you manually export it.  
 
