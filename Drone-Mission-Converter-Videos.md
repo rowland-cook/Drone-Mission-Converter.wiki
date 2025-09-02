@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=LpNjXfqrcAo
 # Importing Mission
 https://www.youtube.com/watch?v=N0rdgO-6yis
 
-# Converting a DJI enterprise mapping mission to a conumer drone mapping mission
+# Converting a DJI enterprise mapping mission to a consumer drone mapping mission
 https://www.youtube.com/watch?v=KYqKa-L8G5Q
 
 # Creating a Mapping mission to be flown on a consumer drone that supports DJI waypoint missions
