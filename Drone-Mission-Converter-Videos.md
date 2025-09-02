@@ -7,7 +7,7 @@ https://www.youtube.com/watch?v=cl4Cvo-cl24
 # The First run
 https://www.youtube.com/watch?v=LpNjXfqrcAo
 
-# Importing Mission
+# Importing Missions
 https://www.youtube.com/watch?v=N0rdgO-6yis
 
 # Converting a DJI enterprise mapping mission to a consumer drone mapping mission
