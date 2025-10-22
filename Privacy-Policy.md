@@ -19,11 +19,16 @@ The App itself does not collect, store, or have access to your credit card, bill
 - The App also allows conversion of enterprise-created missions for use on consumer controllers.  
 - No mapping data is uploaded or shared outside of your device unless you manually export it.  
 
+## Subscriptions & Billing
+- The App uses Google Play Billing and Qonversion to manage in-app purchases and subscriptions.
+- These services may process purchase-related data (such as transaction identifiers or subscription status) solely for the purpose of enabling and validating your purchase.
+- The App does not collect, store, or have access to your credit card details or any personal billing information. All payment processing is handled securely by Google Play and Qonversion in accordance with their respective privacy policies. 
+
 ## Third-Party Services  
-- The App does not use third-party analytics, advertising, or tracking services.  
+- Aside from Google Play Billing and Qonversion (as required for subscription validation), the App does not use any third-party analytics, advertising, or tracking services.  
 
 ## Data Sharing  
-- The App does not share any data with external parties.  
+- The App does not share any data with external parties beyond what is required by Google Play Billing and Qonversion to complete and validate a subscription purchase. 
 
 ## Security  
 Since no personal data is collected, stored, or transmitted, there is no risk of exposure of personal information.  
